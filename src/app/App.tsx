@@ -35,7 +35,7 @@ export default function App() {
 
   // ✅ Colors (kept from your design)
   const PAGE_BG = "bg-[#013763]";
-  const WINTER_BG = "bg-[#3d1f6b]";
+  const WINTER_BG = "bg-[#1c2541]";
   const CARD_OVERLAY = "bg-[#365750]/85";
 
   // ✅ LINKS (from the site)
@@ -139,7 +139,7 @@ export default function App() {
                       rounded-lg
                       px-4 py-3
                       font-bold text-white
-                      bg-[#3d1f6b]/80 hover:bg-white/20
+                      bg-[#1c2541]/80 hover:bg-white/20
                       border border-white/30
                       transition
                       ${SHADOW}
