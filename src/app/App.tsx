@@ -51,7 +51,6 @@ export default function App() {
         "Dec 6, 2026",
         "Dec 13, 2026",
         "Dec 20, 2026",
-        "Dec 27, 2026",
         "Jan 3, 2027",
         "Jan 10, 2027",
         "Jan 17, 2027",
@@ -60,6 +59,7 @@ export default function App() {
         "Feb 7, 2027",
         "Feb 14, 2027",
         "Feb 21, 2027",
+        "Feb 28, 2027",
       ],
     },
   ];
